@@ -38,7 +38,7 @@ public static void main(String[] args) {
 }
 
 ```
-## console
+### console
 ```
 5번 군사가 죽습니다. 
 10번 군사가 죽습니다. 
@@ -62,7 +62,7 @@ public static void main(String[] args) {
 김신은 7번 자리에 서있으면 됩니다.
 ```
 
-## 해설
+### 해설
 
 정리하자면,
 군사 배열리스트 선언 >
