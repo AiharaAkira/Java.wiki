@@ -42,6 +42,8 @@ public class ArrayListName {
         System.out.println("김신은 " + getSurvivingIndex(20, 5) + "번 자리에 서있으면 됩니다.");
     }
 }`
+
+
 `5번 군사가 죽습니다. 
 10번 군사가 죽습니다. 
 15번 군사가 죽습니다. 
@@ -62,6 +64,8 @@ public class ArrayListName {
 8번 군사가 죽습니다. 
 14번 군사가 죽습니다. 
 김신은 7번 자리에 서있으면 됩니다.`
+
+
 정리하자면,
 군사 배열리스트 선언 >
 while
