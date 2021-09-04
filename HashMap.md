@@ -1,4 +1,6 @@
 # WordDictionary
+
+## WordDictionary
 ```
 import java.util.HashMap;
 
@@ -28,7 +30,7 @@ public class WordDictionary {
 
 ```
 
-
+## Main
 ```
 public class Main {
     public static void main(String[] args) {
@@ -46,6 +48,13 @@ public class Main {
 }
 
 ```
+
+## console
+```
+책
+안경
+```
+## 해설
 
 해쉬맵을 사용하여 저장되어 있는 단어의 뜻을 불러오는 프로젝트이다.(이때, 저장되어있지 않은 단어는 null값을 리턴하도록 설정)
 
