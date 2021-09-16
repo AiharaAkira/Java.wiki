@@ -1,8 +1,7 @@
 # Getter&Setter 
 
 > 자바의 특성 중 정보 은닉(Information Hiding)의 특성을 고려한 방식입니다.
-> 클래스의 멤버 변수를 private형으로 구현을 하고 이 멤버 변수에 대한 read/write는 각각 getter/setter 메서드를 통해 처리하도록 구현을 합니다.
-> getter/setter 사용시, 클래스 외부에서는 멤버 변수로 접근이 불가능하고 오직 메서드를 통한 read/write만 가능해집니다.
+
 
 ```
 class Car5 {
@@ -71,6 +70,9 @@ public class EX01_05 {
 }
 
 ```
+
+> 클래스의 멤버 변수를 private형으로 구현을 하고 이 멤버 변수에 대한 read/write는 각각 getter/setter 메서드를 통해 처리하도록 구현을 합니다.
+> getter/setter 사용시, 클래스 외부에서는 멤버 변수로 접근이 불가능하고 오직 메서드를 통한 read/write만 가능해집니다.
 
 ```
 0
